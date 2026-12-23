@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#480911"/>
+      <stop offset=".48" stop-color="#17080d"/>
+      <stop offset="1" stop-color="#080811"/>
+    </linearGradient>
+
+    <linearGradient id="gold" x2=".3" y2="1">
+      <stop stop-color="#fff2ac"/>
+      <stop offset=".25" stop-color="#ffb83e"/>
+      <stop offset=".55" stop-color="#a85313"/>
+      <stop offset=".8" stop-color="#ffc45b"/>
+      <stop offset="1" stop-color="#8f3919"/>
+    </linearGradient>
+
+    <linearGradient id="red" x2=".7" y2="1">
+      <stop stop-color="#ff5536"/>
+      <stop offset=".4" stop-color="#b80d23"/>
+      <stop offset=".75" stop-color="#57091c"/>
+      <stop offset="1" stop-color="#ec2438"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none"
+            stroke="#862032" stroke-width="1" opacity=".45"/>
+    </pattern>
+
+    <filter id="glow" x="-50%" y="-50%"
+            width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <radialGradient id="light">
+      <stop stop-color="#ff253b" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ff253b" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="clip">
+      <rect width="1200" height="420"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)"/>
+    <ellipse cx="180" cy="210" rx="280" ry="230"
+             fill="url(#light)"/>
+
+    <!-- HUD frame -->
+    <path d="M15 55V15H145 M1055 15H1185V55
+             M15 365V405H145 M1055 405H1185V365"
+          stroke="#ff3545" stroke-width="3" fill="none"
+          filter="url(#glow)"/>
+
+    <!-- Iron Man HUD rings -->
+    <g fill="none" stroke="#ff4936">
+      <circle cx="180" cy="210" r="151" opacity=".45"/>
+      <circle cx="180" cy="210" r="140" opacity=".6"/>
+      <circle cx="180" cy="210" r="130"
+              stroke-dasharray="3 7" opacity=".8"/>
+      <circle cx="180" cy="210" r="155" stroke-width="3"
+              stroke-dasharray="55 920" filter="url(#glow)">
+        <animateTransform attributeName="transform"
+          type="rotate" from="0 180 210" to="360 180 210"
+          dur="8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Iron Man helmet -->
+    <path d="M93 132L111 91 147 64 211 60
+             252 88 273 128 268 205 252 267
+             222 313 184 337 143 315 109 268
+             93 204Z"
+          fill="url(#red)" stroke="#ff593b" stroke-width="2"/>
+
+    <path d="M142 92L169 105 199 104 223 88
+             245 118 241 153 257 173 246 224
+             230 260 215 291 187 310 155 290
+             132 257 115 220 108 174 124 151
+             121 120Z"
+          fill="url(#gold)" stroke="#743111" stroke-width="3"/>
+
+    <path d="M142 92L160 129 197 132 214 118 223 88
+             199 104 169 105Z"
+          fill="#ffc85e" stroke="#b66a24" stroke-width="2"/>
+
+    <path d="M115 171L151 161 177 174 173 186
+             134 189Z
+             M194 174L220 160 253 170 239 188
+             202 185Z"
+          fill="#4a1c15"/>
+
+    <!-- Glowing eyes -->
+    <g fill="#91eaff" filter="url(#glow)">
+      <path d="M120 174L146 176 172 182 158 189 132 185Z"/>
+      <path d="M199 182L224 175 248 172 237 185 212 190Z"/>
+      <animate attributeName="opacity" values="1;.55;1"
+               dur="2s" repeatCount="indefinite"/>
+    </g>
+
+    <path d="M177 177L193 177 200 212 187 226 173 212Z"
+          fill="#c47a31" stroke="#75401d" stroke-width="2"/>
+    <path d="M116 196L143 206 160 220 151 247 133 236Z
+             M244 195L220 205 205 220 218 247 235 234Z"
+          fill="#a85b23"/>
+    <path d="M154 253L169 244 202 244 219 253
+             207 263 166 264Z" fill="#582811"/>
+    <path d="M158 271L177 269 198 269 215 272
+             208 290 189 301 168 289Z"
+          fill="#e79736" stroke="#85431e" stroke-width="2"/>
+
+    <!-- Spider web -->
+    <g fill="none" stroke="#ee3548" stroke-width="1.6"
+       opacity=".85">
+      <path d="M1090 180L1200 180
+               M1090 180L1200 244
+               M1090 180L1200 368
+               M1090 180L1090 420
+               M1090 180L950 420
+               M1090 180L850 318
+               M1090 180L825 180
+               M1090 180L850 42
+               M1090 180L986 0
+               M1090 180V0
+               M1090 180L1194 0
+               M1090 180L1200 116"/>
+      <path d="M1118 180Q1113 188 1114 194
+               Q1102 196 1104 204
+               Q1090 199 1076 204
+               Q1077 195 1066 194
+               Q1070 184 1062 180
+               Q1070 176 1066 166
+               Q1077 165 1076 156
+               Q1090 161 1104 156
+               Q1102 165 1114 166
+               Q1113 172 1118 180Z"/>
+      <path d="M1150 180Q1139 197 1142 210
+               Q1116 214 1120 232
+               Q1090 221 1060 232
+               Q1064 214 1038 210
+               Q1041 197 1030 180
+               Q1041 163 1038 150
+               Q1064 146 1060 128
+               Q1090 139 1120 128
+               Q1116 146 1142 150
+               Q1139 163 1150 180Z"/>
+      <path d="M1215 180Q1188 212 1198 242
+               Q1143 250 1152 287
+               Q1090 266 1028 287
+               Q1037 250 982 242
+               Q992 212 965 180
+               Q992 148 982 118
+               Q1037 110 1028 73
+               Q1090 94 1152 73
+               Q1143 110 1198 118
+               Q1188 148 1215 180Z"/>
+    </g>
+
+    <!-- Spider emblem -->
+    <g fill="#ff3d48" stroke="#ff3d48"
+       filter="url(#glow)">
+      <ellipse cx="1090" cy="183" rx="7" ry="12"/>
+      <circle cx="1090" cy="170" r="4"/>
+      <path d="M1086 176L1075 167 1070 154
+               M1094 176L1105 167 1110 154
+               M1084 180L1070 175 1064 165
+               M1096 180L1110 175 1116 165
+               M1084 185L1070 189 1065 201
+               M1096 185L1110 189 1115 201
+               M1086 190L1076 200 1073 213
+               M1094 190L1104 200 1107 213"
+            fill="none" stroke-width="2.5"/>
+    </g>
+
+    <!-- Center display -->
+    <path d="M330 70L348 50H905L923 68
+             M330 80V338L350 358H923"
+          fill="none" stroke="#bb2635" stroke-width="2"/>
+
+    <text x="353" y="82" fill="#ff7051"
+          font-family="monospace" font-size="15"
+          letter-spacing="4">SOMU // DEV SYSTEM</text>
+
+    <text x="350" y="143" fill="#fff0d8"
+          font-family="Arial, sans-serif"
+          font-weight="900" font-size="43">
+      WELCOME TO MY PAGE
+    </text>
+
+    <text x="346" y="211" fill="url(#gold)"
+          font-family="Arial, sans-serif"
+          font-weight="900" font-size="51">
+      SOMASUNDHARAM
+    </text>
+
+    <path d="M352 237H890" stroke="#ff403e" opacity=".8"/>
+
+    <text x="353" y="276" fill="#ffb568"
+          font-family="monospace" font-size="22">
+      AI / SOFTWARE / PROJECTS
+    </text>
+
+    <text x="353" y="317" fill="#ee9d84"
+          font-family="monospace" font-size="15">
+      STARK MODE ACTIVATED
+    </text>
+
+    <!-- Animated scanner -->
+    <rect x="340" y="90" width="3" height="245"
+          fill="#ff6138" filter="url(#glow)" opacity=".65">
+      <animate attributeName="x" values="340;910;340"
+               dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Status light -->
+    <circle cx="355" cy="385" r="5" fill="#ffba39"
+            filter="url(#glow)">
+      <animate attributeName="opacity" values="1;.25;1"
+               dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="371" y="390" fill="#ffae71"
+          font-family="monospace" font-size="13">
+      SYSTEM ONLINE
+    </text>
+
+    <text x="45" y="390" fill="#ff7051"
+          font-family="monospace" font-size="13">ARMOR MK-01</text>
+  </g>
+</svg>
